@@ -5,7 +5,8 @@ Single-page English site for Kamatham Seshadri Educational and Social Welfare Tr
 ## Brand
 
 * `assets/brand/mark.svg` — circular web mark
-* `assets/brand/logo.svg` — circular seal for stationery
+* `assets/brand/logo.svg` — official circular seal (crimson, navy and gold)
+* `assets/brand/seal-mono.svg` — single-colour navy seal for stamps and monochrome print
 * `favicon.svg` — browser icon
 * `letterhead.html` — A4 letterhead; print or save as PDF
 * `assets/brand/og-image.png` — 1200×630 share image for Google, Facebook and X
